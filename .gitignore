@@ -1,0 +1,16 @@
+# Ignore all files outside the project directory
+../*
+
+# Ignore build artifacts
+*.o
+stream
+strmsrv
+
+# Ignore IDE files
+.codio
+.guides
+.settings
+
+# Ignore system files
+.DS_Store
+Thumbs.db
